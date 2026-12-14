@@ -49,9 +49,13 @@ Project repositories and documentation will be added after final review.
 
 ## Education & Professional Training
 
-- Digital Egypt Pioneers Initiative (DEPI) — Data Analysis Track
-- Ministry of Communications and Information Technology (MCIT), Egypt
-- Bachelor of Arts — Helwan University, 2020
+**Digital Egypt Pioneers Initiative (DEPI)**
+- Data Analysis Track
+- A national initiative launched by the Ministry of Communications and Information Technology (MCIT), Egypt.
+
+**Helwan University**
+- Bachelor of Arts in Hebrew Language and Literature
+- Graduation Year: 2020
 
 ## Connect With Me
 
