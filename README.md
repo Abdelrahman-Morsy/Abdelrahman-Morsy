@@ -44,6 +44,7 @@ I am passionate about solving business problems, identifying trends, and support
 | Superstore Sales Analysis | Excel, Power BI | Retail and Sales |
 | Central Superstore SQL Analysis | SQL | Business Performance |
 | Titanic Exploratory Data Analysis | Python, Pandas, Matplotlib | Exploratory Analysis |
+| [Meals & Nutrition Analysis](https://github.com/Abdelrahman-Morsy/Meals-Nutrition-Analysis) | Excel | Food & Nutrition Analytics | 
 
 Project repositories and documentation will be added after final review.
 
